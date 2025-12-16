@@ -1,0 +1,9 @@
+import math
+def testsqrt():
+	num = 25
+	assert math.sqrt(num) == 5
+def testsquare():
+	num = 7
+	assert 7*7 == 40,"7 squre is not equal to 40"
+def testequality():
+	assert 10 == 11
